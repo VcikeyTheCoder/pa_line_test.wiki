@@ -16,10 +16,10 @@ like `[0]`, and maths. Things it fills in for the test:
 - `total_layer_count`: 4
 - every other setting from your file
 
-Open **What gets sent** under each box to see the result.
+Open **Output** under each box to see the result.
 
-If a placeholder can't be filled it stays as it is and the checks show an
-error. Edit it by hand.
+Unknown placeholders are left as they are and show up as an error in the
+checks. Edit them by hand.
 
 If the start G-code doesn't heat the nozzle or bed itself, the test heats
 them first (same as Orca).

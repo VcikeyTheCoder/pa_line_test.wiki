@@ -1,6 +1,6 @@
 # Settings
 
-Blue edge: from your file. Orange edge: changed by you. No edge: default.
+Blue edge: from file. Orange edge: modified. No edge: default.
 
 ## Test
 

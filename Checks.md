@@ -1,7 +1,7 @@
 # Checks
 
-The page checks your settings before you print. Errors are things that
-won't work, checks are things that look off, notes are just info.
+The page checks your settings before you print. **Error**: the test won't
+work as set. **Warning**: something is unusual. **Info**: just a note.
 
 It looks at:
 

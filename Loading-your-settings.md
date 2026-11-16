@@ -11,6 +11,6 @@ process you want to test, then drop one of these on the page:
 Custom printer profiles are fine, the file has the final values, not just the
 preset names.
 
-No file? Click **Start from defaults** and fill in your printer and filament.
+No file? Click **Use defaults** and fill in your printer and filament.
 
-**Back to file values** undoes everything you changed since loading.
+**Restore file values** undoes everything you changed since loading.
