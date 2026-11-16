@@ -14,6 +14,10 @@ like `[0]`, and maths. Things it fills in for the test:
 - `first_layer_print_min` / `max` and `adaptive_bed_mesh_min` / `max`: the
   test area, so adaptive mesh only probes where it prints
 - `total_layer_count`: 4
+
+For Klipper's own adaptive mesh (`BED_MESH_CALIBRATE ADAPTIVE=1`) or KAMP,
+the test is written as one labelled object, the same way Orca does it. See
+**Label object** in [Settings](Settings).
 - every other setting from your file
 
 Open **Output** under each box to see the result.

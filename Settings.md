@@ -11,6 +11,7 @@ Blue edge: from file. Orange edge: modified. No edge: default.
 | Bar length | Length of each bar, default 90 mm |
 | Slow part at each end | Slow length before and after the fast part, default 20 mm |
 | Center X / Y | Where the test goes. Default is the middle of the bed |
+| Label object (adaptive bed mesh) | On by default. Adds the test as one object (`EXCLUDE_OBJECT_DEFINE`), so `BED_MESH_CALIBRATE ADAPTIVE=1` or KAMP only probes the test area. Needs `[exclude_object]` in `printer.cfg` |
 
 ## Speed and acceleration
 
